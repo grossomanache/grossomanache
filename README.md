@@ -4,7 +4,7 @@
         I'm a software engineer with extensive experience across back-end, front-end, databases, and cloud platforms, ensuring robust and scalable solutions. 
         <br/>
         <br/>
-        Currently building <a href="https://grossolabs.com/">Grosso Labs<a/>
+        Building <a href="https://serafin.fyi/">Serafín<a/>
         <br/>
         <br/>
         Based in 📍 Santiago, Chile
